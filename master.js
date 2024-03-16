@@ -124,15 +124,15 @@ class Controller {
       panel.setup(panels_container);
     });
     this.output_panel.setup(panels_container);
-    let self = this;
-    document.getElementById("button-export").addEventListener("click", () => {
-      self.export();
-    });
-    document
-      .getElementById("button-load-config-file")
-      .addEventListener("click", () => {
-        self.load_config_from_file();
-      });
+    // let self = this;
+    // document.getElementById("button-export").addEventListener("click", () => {
+    //   self.export();
+    // });
+    // document
+    //   .getElementById("button-load-config-file")
+    //   .addEventListener("click", () => {
+    //     self.load_config_from_file();
+    //   });
   }
 
   add_noise_panel() {

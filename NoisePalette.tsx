@@ -45,7 +45,7 @@ export const NoisePalette = () => {
                     </div>
                 </div>
                 <div className="modal-footer">
-                    <button id="button-export">Export as PNG</button>
+                    <button id="button-export" onClick={() => controller.export()}>Export as PNG</button>
                 </div>
             </div>
         </div>
@@ -62,7 +62,7 @@ export const NoisePalette = () => {
                     </div>
                 </div>
                 <div className="modal-footer">
-                    <button id="button-load-config-file">Load</button>
+                    <button id="button-load-config-file" onClick={() => controller.load_config_from_file()}>Load</button>
                 </div>
             </div>
         </div>
