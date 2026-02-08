@@ -24,11 +24,11 @@ class Spline {
     if (P0.hr == null && P1.hl == null) {
       return Utils.lerp(P0, P1, x);
     } else if (P0.hr == null) {
-      return cubic_bezier(P0, P0, P1.hl, P1, x, this.tol);
+      return Utils.cubic_bezier(P0, P0, P1.hl, P1, x, this.tol);
     } else if (P1.hl == null) {
-      return cubic_bezier(P0, P0.hr, P1, P1, x, this.tol);
+      return Utils.cubic_bezier(P0, P0.hr, P1, P1, x, this.tol);
     } else {
-      return cubic_bezier(P0, P0.hr, P1.hl, P1, x, this.tol);
+      return Utils.cubic_bezier(P0, P0.hr, P1.hl, P1, x, this.tol);
     }
   }
 
